@@ -78,3 +78,7 @@ Currently focused on Terraform Enterprise, cloud infrastructure, Infrastructure 
 This GitHub profile brings together hands-on labs, technical experiments, reusable infrastructure modules, automation workflows, and open source contributions.
 
 My goal is to share practical knowledge, contribute to the technical community, and continuously improve my engineering skills.
+
+## Technical References
+
+- [Terraform Enterprise Documentation](https://developer.hashicorp.com/terraform/enterprise)
