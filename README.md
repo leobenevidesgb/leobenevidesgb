@@ -82,3 +82,7 @@ My goal is to share practical knowledge, contribute to the technical community, 
 ## Technical References
 
 - [Terraform Enterprise Documentation](https://developer.hashicorp.com/terraform/enterprise)
+- [Terraform Documentation](https://developer.hashicorp.com/terraform/docs)
+- [Terraform Provider TFE](https://registry.terraform.io/providers/hashicorp/tfe/latest/docs)
+- [Vault Documentation](https://developer.hashicorp.com/vault/docs)
+- [Sentinel Documentation](https://developer.hashicorp.com/sentinel/docs)
