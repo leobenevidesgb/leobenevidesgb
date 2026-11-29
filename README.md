@@ -71,6 +71,7 @@ Currently focused on Terraform Enterprise, cloud infrastructure, Infrastructure 
 - Reusable Terraform modules
 - Preparing for the Terraform Professional certification
 - Open source contributions
+- Developing a Terraform Enterprise Technical Journey, consolidating hands-on experience in platform architecture, automation, governance, and infrastructure as code.
 
 ## Projects & Open Source
 
