@@ -86,3 +86,5 @@ My goal is to share practical knowledge, contribute to the technical community, 
 - [Terraform Provider TFE](https://registry.terraform.io/providers/hashicorp/tfe/latest/docs)
 - [Vault Documentation](https://developer.hashicorp.com/vault/docs)
 - [Sentinel Documentation](https://developer.hashicorp.com/sentinel/docs)
+- [Helm Documentation](https://helm.sh/docs/)
+- [Kubernetes Documentation](https://kubernetes.io/docs/)
